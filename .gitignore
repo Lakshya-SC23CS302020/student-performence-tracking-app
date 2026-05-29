@@ -1,0 +1,15 @@
+# Node.js dependencies
+node_modules/
+
+# Python virtual environment
+venv/
+
+# IDE and editor settings
+.vscode/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# MacOS files
+.DS_Store
